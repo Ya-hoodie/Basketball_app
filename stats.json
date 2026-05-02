@@ -1,0 +1,20 @@
+[
+    {
+        "id": "69f60f30e6470",
+        "name": "John Doe",
+        "type": "Free Throws",
+        "made": 8,
+        "attempted": 10,
+        "percentage": 80,
+        "date": "2026-05-02 17:50"
+    },
+    {
+        "id": "69f60f87a512b",
+        "name": "brian Mwolee",
+        "type": "Three Pointers",
+        "made": 37,
+        "attempted": 65,
+        "percentage": 57,
+        "date": "2026-05-02 17:51"
+    }
+]
